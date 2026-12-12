@@ -33,7 +33,7 @@ dialog.addEventListener('click', (event) => {
 });
 
 form.addEventListener('submit', (event) => {
-  event.preventEvent();
+  event.preventDefault();
   const name = new FormData(form).get('name');
   dialogTitle.textContent = `Welcome, ${name || 'friend'}!`;
   dialogCopy.textContent = 'Demo profile created locally. No data was sent or stored.';
