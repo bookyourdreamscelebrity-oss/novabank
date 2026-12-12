@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NovaBank fictional digital banking demo">
+  <title>NovaBank — Banking made beautifully simple</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav-shell">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#" aria-label="NovaBank home">
+        <span class="brand-mark" aria-hidden="true"><span></span></span>
+        NovaBank
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <div class="nav-links" id="nav-links">
+        <a href="#accounts">Accounts</a>
+        <a href="#features">Features</a>
+        <a href="#security">Security</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="text-button" type="button" data-open-login>Log in</button>
+        <button class="primary-button small" type="button" data-open-account>Open account</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-grid container">
+        <div class="hero-copy">
+          <div class="eyebrow"><span></span> A smarter way to bank</div>
+          <h1>Your money,<br><em>moving forward.</em></h1>
+          <p>One beautifully simple account for spending, saving, and building the life you want.</p>
+          <div class="hero-actions">
+            <button class="primary-button" type="button" data-open-account>Open a free account <span>→</span></button>
+            <a class="secondary-button" href="#features">Explore features</a>
+          </div>
+          <div class="trust-row">
+            <div class="avatars" aria-hidden="true"><span>A</span><span>M</span><span>K</span></div>
+            <div><strong>Trusted by 120,000+</strong><br><span>fictional members</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="NovaBank account preview">
+          <div class="glow"></div>
+          <div class="bank-card">
+            <div class="card-top"><div class="brand brand-light"><span class="brand-mark" aria-hidden="true"><span></span></span>NovaBank</div><span class="card-contactless">)))</span></div>
+            <div class="card-chip"></div>
+            <div class="card-number">•••• &nbsp;•••• &nbsp;•••• &nbsp;4821</div>
+            <div class="card-bottom"><div><small>CARD HOLDER</small><strong>ALEX MORGAN</strong></div><strong class="card-type">VISA</strong></div>
+          </div>
+          <aside class="balance-card">
+            <div class="balance-heading"><span>Total balance</span><button aria-label="More balance options">•••</button></div>
+            <strong>$24,680.20</strong>
+            <div class="mini-chart" aria-hidden="true">
+              <svg viewBox="0 0 260 85" role="img"><path d="M0 68 C28 72,35 47,62 52 S94 69,122 43 S158 48,181 28 S220 38,260 8"/><line x1="0" y1="84" x2="260" y2="84"/></svg>
+            </div>
+            <div class="balance-stats"><span><i class="dot green"></i>Income <strong>$8,420</strong></span><span><i class="dot purple"></i>Spent <strong>$3,180</strong></span></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature-strip" id="accounts">
+      <div class="container strip-grid">
+        <article><span class="feature-icon">◎</span><div><strong>No hidden fees</strong><p>Clear, simple, and always upfront</p></div></article>
+        <article><span class="feature-icon">↗</span><div><strong>4.20% APY</strong><p>Earn more on your savings</p></div></article>
+        <article><span class="feature-icon">⌁</span><div><strong>Instant transfers</strong><p>Move money in seconds</p></div></article>
+      </div>
+    </section>
+
+    <section class="features container" id="features">
+      <div class="section-heading"><div><span class="kicker">BUILT FOR YOUR LIFE</span><h2>Everything you need.<br>Nothing you don't.</h2></div><p>Thoughtful tools that make everyday banking feel effortless.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card mint"><span class="card-number-label">01</span><div class="feature-art wallet-art"><div class="wallet"><span>NOVA</span><b>$12,840</b></div></div><h3>Spend with confidence</h3><p>Real-time insights help you stay on top of every purchase.</p></article>
+        <article class="feature-card cream"><span class="card-number-label">02</span><div class="feature-art savings-art"><div class="savings-ring"><span>72%<small>of goal</small></span></div></div><h3>Save without thinking</h3><p>Automatic roundups turn spare change into future plans.</p></article>
+        <article class="feature-card lilac"><span class="card-number-label">03</span><div class="feature-art transfer-art"><div class="person"></div><div class="transfer-pill"><span>→</span><b>$250.00</b></div></div><h3>Move money instantly</h3><p>Send and receive funds quickly with no extra steps.</p></article>
+      </div>
+    </section>
+
+    <section class="security" id="security">
+      <div class="container security-grid">
+        <div><span class="kicker">SAFE BY DESIGN</span><h2>Your money is<br><em>protected.</em></h2></div>
+        <div class="security-list"><article><span>01</span><div><h3>Advanced encryption</h3><p>Your data stays private with modern security controls.</p></div></article><article><span>02</span><div><h3>Real-time alerts</h3><p>Know immediately when activity happens on your account.</p></div></article><article><span>03</span><div><h3>24/7 support</h3><p>A friendly team is always ready to help.</p></div></article></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="container footer-grid"><a class="brand" href="#"><span class="brand-mark" aria-hidden="true"><span></span></span>NovaBank</a><p>Fictional demonstration only. Not a real financial institution or an offer of banking services.</p><button class="primary-button small" type="button" data-open-account>Open account</button></div>
+  </footer>
+
+  <dialog id="account-dialog">
+    <button class="dialog-close" type="button" aria-label="Close">×</button>
+    <div class="dialog-icon">N</div>
+    <h2 id="dialog-title">Start with NovaBank</h2>
+    <p id="dialog-copy">Create a demonstration profile. No real financial account will be opened.</p>
+    <form id="demo-form">
+      <label>Full name<input name="name" required placeholder="Alex Morgan"></label>
+      <label>Email address<input name="email" type="email" required placeholder="alex@example.com"></label>
+      <button class="primary-button" type="submit">Continue</button>
+    </form>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
